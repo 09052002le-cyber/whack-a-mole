@@ -1,0 +1,48 @@
+body {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(skyblue, #d9f7be); /* troi xanh -> xanh non */
+    margin: 0;
+    padding: 0;
+  }
+  
+  /* dong lua o duoi */
+  .field {
+    margin: 20px auto;
+    width: 600px;
+    height: 400px;
+    background: linear-gradient(#f6d365, #fda085); /* vang lua */
+    border: 5px solid #8b5a2b;
+    border-radius: 15px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    gap: 20px;
+    padding: 20px;
+  }
+  
+  /* lo chuot */
+  .hole {
+    background: #5c4033; /* mau nau dat */
+    border-radius: 50%;
+    position: relative;
+    overflow: hidden;
+  }
+  
+  /* chuot */
+  .mole {
+    width: 80px;
+    height: 80px;
+    background: gray;
+    border-radius: 50%;
+    position: absolute;
+    bottom: -100px;
+    left: 50%;
+    transform: translateX(-50%);
+    transition: bottom 0.3s;
+  }
+  
+  .mole.show {
+    bottom: 0;
+  }
+  
